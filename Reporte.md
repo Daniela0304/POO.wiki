@@ -1,6 +1,6 @@
 # Reporte de Instalación de Entorno de Desarrollo
 
-**Nombre del alumna:** Daniela López Pacheco  
+**Nombre de alumna:** Daniela López Pacheco  
 **Materia:** Programación Orientada a Objetos  
 **Grupo:** TIID 215
 **Fecha:** 12/05/25 
